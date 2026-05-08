@@ -1,10 +1,19 @@
-# problemasSecuenciales
-Nombre: Fatima Medrano Terrazas
-Grupo: F
-Grado: 4
-Escuela: CBTis 122
-Practica: Problemas secuenciales
-Descripcion: Diseñe un sitio web que tendrá la configuración que se muestra en la imagen anexa. 2.1 Realice una página web con JS que representen el algoritmo para obtener el área de un triángulo.
+# 📝 Registro de Ejercicios - Identificación del Alumno
+
+## 👤 Datos del Alumno
+| Campo             | Información             |
+|-------------------|-------------------------|
+| Nombre completo   | Fatima Medrano Terrazas |
+| Número de control | 24308051220935          |
+| Grupo             | F                       |
+| Grado             | 4°                      |
+| Escuela           | CBTis 122               |
+| Especialidad      | Programacion            |
+
+## 📘 Información del Ejercicio
+- Título del ejercicio: Problemas secuenciales
+- Descripción:  
+ Diseñe un sitio web que tendrá la configuración que se muestra en la imagen anexa.
 
 2.1 Realice una página web con JS que representen el algoritmo para obtener el área de un triángulo.
 2.2 Una empresa importadora desea determinar cuántos dólares puede adquirir con equis cantidad de dinero mexicano. Realice una página web con JS que representen el algoritmo para tal fin.
@@ -16,4 +25,3 @@ Descripcion: Diseñe un sitio web que tendrá la configuración que se muestra e
 2.8 Se requiere determinar el tiempo que tarda una persona en llegar de una ciudad a otra en bicicleta, considerando que lleva una velocidad constante. Realice una página web con JS que representen el algoritmo para tal fin.
 2.9 Se requiere determinar el costo que tendrá realizar una llamada telefónica con base en el tiempo que dura la llamada y en el costo por minuto. Realice una página web con JS que representen el algoritmo para tal fin.
 2.10 La CONAGUA requiere determinar el pago que debe realizar una persona por el total de metros cúbicos que consume de agua. Realice una pagina web con css y js que permita determinar ese pago.
-
